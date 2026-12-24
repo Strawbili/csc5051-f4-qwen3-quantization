@@ -1,0 +1,483 @@
+{
+  "source_sha256": {
+    "Qwen3-4B完整测试集实验报告(1).md": "354ab5d1ac96a7f11a2066c1e3aafc531fbd45c0e46102bdf452edc686caac42",
+    "Qwen3-4B RULER 全量实验报告.md": "654580f145a3616dea32a9e62dbe301e3c2cd8a9ceb3fb1f8bb43f8f9184286b",
+    "Qwen3-4B RULER 显存与耗时分析.md": "950e1f4665df29cad0e5c0cf8a592120588582bec741c25c1ab6344138d7a6b9"
+  },
+  "models": [
+    "BF16",
+    "GPTQ",
+    "AWQ"
+  ],
+  "workloads": [
+    "GSM8K",
+    "HumanEval",
+    "RULER 8K",
+    "RULER 32K",
+    "RULER 128K"
+  ],
+  "scores_pct": {
+    "GSM8K": [
+      "90.52",
+      "89.23",
+      "88.70"
+    ],
+    "HumanEval": [
+      "81.10",
+      "78.66",
+      "78.05"
+    ],
+    "RULER 8K": [
+      "94.00",
+      "95.94",
+      "93.61"
+    ],
+    "RULER 32K": [
+      "90.67",
+      "88.44",
+      "90.12"
+    ],
+    "RULER 128K": [
+      "61.42",
+      "57.85",
+      "51.46"
+    ]
+  },
+  "passed": {
+    "GSM8K": [
+      "1194/1319",
+      "1177/1319",
+      "1170/1319"
+    ],
+    "HumanEval": [
+      "133/164",
+      "129/164",
+      "128/164"
+    ]
+  },
+  "changes_vs_BF16": {
+    "GSM8K": {
+      "GPTQ": {
+        "score_pp": "-1.29",
+        "throughput_pct": "-39.8",
+        "allocated_pct": "-48.9"
+      },
+      "AWQ": {
+        "score_pp": "-1.82",
+        "throughput_pct": "-35.1",
+        "allocated_pct": "-47.9"
+      }
+    },
+    "HumanEval": {
+      "GPTQ": {
+        "score_pp": "-2.44",
+        "throughput_pct": "-56.8",
+        "allocated_pct": "-39.0"
+      },
+      "AWQ": {
+        "score_pp": "-3.05",
+        "throughput_pct": "-26.7",
+        "allocated_pct": "-51.7"
+      }
+    },
+    "RULER 8K": {
+      "GPTQ": {
+        "score_pp": "+1.94",
+        "throughput_pct": "-18.0",
+        "allocated_pct": "-24.0"
+      },
+      "AWQ": {
+        "score_pp": "-0.39",
+        "throughput_pct": "-14.3",
+        "allocated_pct": "-24.0"
+      }
+    },
+    "RULER 32K": {
+      "GPTQ": {
+        "score_pp": "-2.22",
+        "throughput_pct": "-4.1",
+        "allocated_pct": "-9.5"
+      },
+      "AWQ": {
+        "score_pp": "-0.54",
+        "throughput_pct": "+0.7",
+        "allocated_pct": "-9.5"
+      }
+    },
+    "RULER 128K": {
+      "GPTQ": {
+        "score_pp": "-3.57",
+        "throughput_pct": "+4.1",
+        "allocated_pct": "-5.6"
+      },
+      "AWQ": {
+        "score_pp": "-9.96",
+        "throughput_pct": "-2.9",
+        "allocated_pct": "-5.6"
+      }
+    }
+  },
+  "full_runs": {
+    "GSM8K": {
+      "BF16": {
+        "seconds": "1986.22",
+        "tokens_s": "171.25",
+        "allocated_GiB": "10.41",
+        "reserved_GiB": "11.14"
+      },
+      "GPTQ": {
+        "seconds": "3115.82",
+        "tokens_s": "103.08",
+        "allocated_GiB": "5.32",
+        "reserved_GiB": "13.01"
+      },
+      "AWQ": {
+        "seconds": "2912.78",
+        "tokens_s": "111.11",
+        "allocated_GiB": "5.42",
+        "reserved_GiB": "13.66"
+      }
+    },
+    "HumanEval": {
+      "BF16": {
+        "seconds": "178.23",
+        "tokens_s": "164.17",
+        "allocated_GiB": "9.66",
+        "reserved_GiB": "10.64"
+      },
+      "GPTQ": {
+        "seconds": "408.33",
+        "tokens_s": "70.85",
+        "allocated_GiB": "5.89",
+        "reserved_GiB": "16.68"
+      },
+      "AWQ": {
+        "seconds": "234.71",
+        "tokens_s": "120.33",
+        "allocated_GiB": "4.67",
+        "reserved_GiB": "6.18"
+      }
+    },
+    "RULER 8K": {
+      "BF16": {
+        "seconds": "181.43",
+        "tokens_s": "35.02",
+        "allocated_GiB": "20.86",
+        "reserved_GiB": "25.31"
+      },
+      "GPTQ": {
+        "seconds": "223.75",
+        "tokens_s": "28.71",
+        "allocated_GiB": "15.85",
+        "reserved_GiB": "20.31"
+      },
+      "AWQ": {
+        "seconds": "255.15",
+        "tokens_s": "30.01",
+        "allocated_GiB": "15.85",
+        "reserved_GiB": "20.30"
+      }
+    },
+    "RULER 32K": {
+      "BF16": {
+        "seconds": "730.82",
+        "tokens_s": "9.08",
+        "allocated_GiB": "52.71",
+        "reserved_GiB": "65.43"
+      },
+      "GPTQ": {
+        "seconds": "753.85",
+        "tokens_s": "8.71",
+        "allocated_GiB": "47.70",
+        "reserved_GiB": "60.44"
+      },
+      "AWQ": {
+        "seconds": "733.67",
+        "tokens_s": "9.14",
+        "allocated_GiB": "47.70",
+        "reserved_GiB": "60.43"
+      }
+    },
+    "RULER 128K": {
+      "BF16": {
+        "seconds": "4833.05",
+        "tokens_s": "1.89",
+        "allocated_GiB": "45.36",
+        "reserved_GiB": "54.75"
+      },
+      "GPTQ": {
+        "seconds": "5147.96",
+        "tokens_s": "1.97",
+        "allocated_GiB": "42.84",
+        "reserved_GiB": "52.24"
+      },
+      "AWQ": {
+        "seconds": "4936.29",
+        "tokens_s": "1.84",
+        "allocated_GiB": "42.83",
+        "reserved_GiB": "52.23"
+      }
+    }
+  },
+  "ruler_pct": {
+    "8K": {
+      "UUID retrieval": [
+        "100.00",
+        "100.00",
+        "96.67"
+      ],
+      "Multi-query": [
+        "100.00",
+        "100.00",
+        "100.00"
+      ],
+      "Tracking": [
+        "96.00",
+        "99.33",
+        "100.00"
+      ],
+      "Frequent words": [
+        "80.00",
+        "84.44",
+        "77.78"
+      ]
+    },
+    "32K": {
+      "UUID retrieval": [
+        "93.33",
+        "93.33",
+        "86.67"
+      ],
+      "Multi-query": [
+        "100.00",
+        "100.00",
+        "99.17"
+      ],
+      "Tracking": [
+        "82.67",
+        "69.33",
+        "88.00"
+      ],
+      "Frequent words": [
+        "86.67",
+        "91.11",
+        "86.67"
+      ]
+    },
+    "128K": {
+      "UUID retrieval": [
+        "13.33",
+        "3.33",
+        "0.00"
+      ],
+      "Multi-query": [
+        "85.00",
+        "75.83",
+        "85.83"
+      ],
+      "Tracking": [
+        "60.67",
+        "70.00",
+        "40.00"
+      ],
+      "Frequent words": [
+        "86.67",
+        "82.22",
+        "80.00"
+      ]
+    }
+  },
+  "gate": {
+    "2": {
+      "AWQ": {
+        "FP16": {
+          "median_us": "35.74",
+          "extra_MiB": "0.037"
+        },
+        "PyTorch": {
+          "median_us": "791.68",
+          "extra_MiB": "167.75"
+        },
+        "Triton": {
+          "median_us": "53.50",
+          "extra_MiB": "0.111"
+        },
+        "Marlin": {
+          "median_us": "12.86",
+          "extra_MiB": "2.537"
+        }
+      },
+      "GPTQ": {
+        "FP16": {
+          "median_us": "35.58",
+          "extra_MiB": "0.037"
+        },
+        "PyTorch": {
+          "median_us": "605.41",
+          "extra_MiB": "192.19"
+        },
+        "Triton": {
+          "median_us": "114.46",
+          "extra_MiB": "48.037"
+        },
+        "Marlin": {
+          "median_us": "12.06",
+          "extra_MiB": "1.725"
+        }
+      }
+    },
+    "8": {
+      "AWQ": {
+        "FP16": {
+          "median_us": "36.13",
+          "extra_MiB": "0.148"
+        },
+        "PyTorch": {
+          "median_us": "791.78",
+          "extra_MiB": "167.75"
+        },
+        "Triton": {
+          "median_us": "55.04",
+          "extra_MiB": "0.445"
+        },
+        "Marlin": {
+          "median_us": "13.12",
+          "extra_MiB": "2.648"
+        }
+      },
+      "GPTQ": {
+        "FP16": {
+          "median_us": "36.16",
+          "extra_MiB": "0.148"
+        },
+        "PyTorch": {
+          "median_us": "605.47",
+          "extra_MiB": "192.19"
+        },
+        "Triton": {
+          "median_us": "114.34",
+          "extra_MiB": "48.148"
+        },
+        "Marlin": {
+          "median_us": "12.22",
+          "extra_MiB": "1.836"
+        }
+      }
+    },
+    "16384": {
+      "AWQ": {
+        "FP16": {
+          "median_us": "3471.14",
+          "extra_MiB": "304.00"
+        },
+        "PyTorch": {
+          "median_us": "4166.37",
+          "extra_MiB": "352.50"
+        },
+        "Triton": {
+          "median_us": "3536.51",
+          "extra_MiB": "352.00"
+        },
+        "Marlin": {
+          "median_us": "4642.08",
+          "extra_MiB": "310.88"
+        }
+      },
+      "GPTQ": {
+        "FP16": {
+          "median_us": "3470.46",
+          "extra_MiB": "304.00"
+        },
+        "PyTorch": {
+          "median_us": "3930.37",
+          "extra_MiB": "352.50"
+        },
+        "Triton": {
+          "median_us": "3549.02",
+          "extra_MiB": "352.00"
+        },
+        "Marlin": {
+          "median_us": "4510.02",
+          "extra_MiB": "311.12"
+        }
+      }
+    }
+  },
+  "replay_128K": {
+    "BF16": {
+      "resident_GiB": "7.500",
+      "cache_GiB": "35.931",
+      "peak_GiB": "45.356",
+      "other_GiB": "1.925",
+      "prefill_s": "64.575",
+      "prefill_projection_s": "7.515",
+      "prefill_attention_s": "52.375",
+      "decode_steps": "108",
+      "decode_ms": "185.03",
+      "projection_ms": "11.13",
+      "attention_ms": "160.62",
+      "kv_update_ms": "1.79",
+      "other_ms": "11.49"
+    },
+    "AWQ Triton": {
+      "resident_GiB": "2.491",
+      "cache_GiB": "35.931",
+      "peak_GiB": "40.345",
+      "other_GiB": "1.924",
+      "prefill_s": "64.624",
+      "prefill_projection_s": "7.603",
+      "prefill_attention_s": "52.476",
+      "decode_steps": "127",
+      "decode_ms": "215.08",
+      "projection_ms": "29.20",
+      "attention_ms": "161.30",
+      "kv_update_ms": "1.87",
+      "other_ms": "22.72"
+    },
+    "GPTQ Triton": {
+      "resident_GiB": "2.494",
+      "cache_GiB": "35.931",
+      "peak_GiB": "40.349",
+      "other_GiB": "1.924",
+      "prefill_s": "64.793",
+      "prefill_projection_s": "7.690",
+      "prefill_attention_s": "52.558",
+      "decode_steps": "127",
+      "decode_ms": "225.67",
+      "projection_ms": "39.86",
+      "attention_ms": "161.76",
+      "kv_update_ms": "1.91",
+      "other_ms": "22.14"
+    },
+    "AWQ Marlin": {
+      "resident_GiB": "2.492",
+      "cache_GiB": "35.931",
+      "peak_GiB": "40.347",
+      "other_GiB": "1.924",
+      "prefill_s": "68.538",
+      "prefill_projection_s": "11.195",
+      "prefill_attention_s": "52.805",
+      "decode_steps": "127",
+      "decode_ms": "185.26",
+      "projection_ms": "5.77",
+      "attention_ms": "160.71",
+      "kv_update_ms": "1.79",
+      "other_ms": "16.99"
+    },
+    "GPTQ Marlin": {
+      "resident_GiB": "2.478",
+      "cache_GiB": "35.931",
+      "peak_GiB": "40.332",
+      "other_GiB": "1.923",
+      "prefill_s": "68.416",
+      "prefill_projection_s": "10.996",
+      "prefill_attention_s": "52.883",
+      "decode_steps": "127",
+      "decode_ms": "185.04",
+      "projection_ms": "5.61",
+      "attention_ms": "164.86",
+      "kv_update_ms": "1.83",
+      "other_ms": "12.75"
+    }
+  }
+}

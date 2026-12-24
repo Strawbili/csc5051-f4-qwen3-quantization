@@ -1,0 +1,10 @@
+__pycache__/
+.DS_Store
+.venv/
+.env
+.env.*
+/figures/
+/inputs/
+/models/
+/runs/
+/vendor/

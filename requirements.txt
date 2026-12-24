@@ -1,0 +1,15 @@
+# Install the CUDA PyTorch and FlashAttention builds documented in README.md first.
+transformers==5.12.1
+triton==3.6.0
+hqq==0.2.8.post2
+accelerate
+termcolor==3.2.0
+numpy
+scipy
+PyYAML
+tenacity
+tqdm
+nltk
+wonderwords
+beautifulsoup4
+html2text
